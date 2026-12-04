@@ -18,10 +18,13 @@ Statistical Analysis Tool:Jamovi (used throughout for descriptive insights, Pear
 ## Key Findings & Takeaways
 Resolution Speed Matters Most:Faster overall issue resolution drives perceived chatbot helpfulness and time savings more strongly than raw response latency alone.
 Complementary Hybrid Support:Chatbots perform well on routine, structured inquiries, while human agents remain essential for complex, nuanced, or emotionally sensitive interactions.
-Multilingual & UX Nuances: Language accuracy and contextual/conversational memory strongly shape user trust and reduce frustration, while several demographic and usage models show low R^2 values and small sub-sample sizes—highlighting the need for broader variables and larger samples in future work.
+Multilingual & UX Nuances: Language accuracy and contextual/conversational memory strongly shape user trust and reduce frustration, while several demographic and usage models show low R^2 values and small sub-sample sizes highlighting the need for broader variables and larger samples in future work.
 
 ## Repository Contents
 first research project.pdf — Full research report
+
 presentation slides.pdf  — Research presentation slides
+
 Feedback Form.pdf — Feedback / evaluation form
+
 Book1.xlsx - Sheet1.csv  — Dataset used for analysis
